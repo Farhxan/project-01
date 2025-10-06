@@ -1,0 +1,48 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - heading "Welcome Back!" [level=2] [ref=e7]
+          - paragraph [ref=e8]: India's Fastest-Growing 🚀 Trust-Based Marketplace
+        - img "login-img" [ref=e9]
+      - generic [ref=e10]:
+        - link "Pipex.ai" [ref=e12] [cursor=pointer]:
+          - /url: https://pipex.ai
+          - img "Pipex.ai" [ref=e13] [cursor=pointer]
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - generic [ref=e17]: Email or Username
+            - textbox "Email or Username" [ref=e18]
+          - generic [ref=e19]:
+            - generic [ref=e20]: Password
+            - generic [ref=e21]:
+              - textbox "Password" [ref=e22]: Pipex@F60
+              - button [ref=e23] [cursor=pointer]:
+                - img [ref=e24] [cursor=pointer]
+            - generic [ref=e29]:
+              - generic [ref=e30]:
+                - generic [ref=e31]: What is 1 + 2 ?
+                - spinbutton "What is 1 + 2 ?" [ref=e32]
+              - generic [ref=e33]:
+                - generic [ref=e34]: Mobile No. (required)*
+                - spinbutton [ref=e35]
+            - generic [ref=e36]:
+              - generic [ref=e37]:
+                - checkbox "Remember me" [ref=e38] [cursor=pointer]
+                - generic [ref=e39] [cursor=pointer]: Remember me
+              - button "Forgot password?" [ref=e40] [cursor=pointer]
+          - button "Sign In" [ref=e41] [cursor=pointer]
+        - paragraph [ref=e43]:
+          - text: Don't have an account?
+          - link "Sign Up" [ref=e44] [cursor=pointer]:
+            - /url: /auth/signup
+    - generic [ref=e45]:
+      - text: Kindly enter the valid email and password
+      - button "close" [ref=e46] [cursor=pointer]:
+        - img [ref=e47] [cursor=pointer]
+  - alert [ref=e51]
+```

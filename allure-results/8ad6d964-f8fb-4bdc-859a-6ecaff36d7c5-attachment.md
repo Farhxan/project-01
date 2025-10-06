@@ -1,0 +1,1501 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - navigation [ref=e5]:
+        - generic [ref=e6]:
+          - link "Pipex.ai" [ref=e8] [cursor=pointer]:
+            - /url: https://pipex.ai
+            - img "Pipex.ai" [ref=e9] [cursor=pointer]
+          - generic [ref=e11]:
+            - textbox "70% of engineers find products faster here..." [ref=e12]
+            - button "search-btn" [ref=e14] [cursor=pointer]:
+              - img [ref=e15] [cursor=pointer]
+          - generic [ref=e18]:
+            - button "rfq-btn" [ref=e19] [cursor=pointer]:
+              - img [ref=e20] [cursor=pointer]
+              - paragraph [ref=e23] [cursor=pointer]: Post Requirement
+            - button "Sign In" [ref=e25] [cursor=pointer]:
+              - img [ref=e26] [cursor=pointer]
+              - generic [ref=e29] [cursor=pointer]: Sign In
+            - generic [ref=e30]: "|"
+            - combobox [ref=e31] [cursor=pointer]:
+              - option "₹ INR" [selected]
+              - option "$ USD"
+      - main [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - generic [ref=e35]:
+              - link "Round Bar-category Round Bar" [ref=e36] [cursor=pointer]:
+                - /url: https://pipex.ai/products/round-bar
+                - img "Round Bar-category" [ref=e37] [cursor=pointer]
+                - paragraph [ref=e38] [cursor=pointer]: Round Bar
+              - link "Wire Mesh-category Wire Mesh" [ref=e39] [cursor=pointer]:
+                - /url: https://pipex.ai/products/wire-mesh
+                - img "Wire Mesh-category" [ref=e40] [cursor=pointer]
+                - paragraph [ref=e41] [cursor=pointer]: Wire Mesh
+              - link "Valves-category Valves" [ref=e42] [cursor=pointer]:
+                - /url: https://pipex.ai/products/valves
+                - img "Valves-category" [ref=e43] [cursor=pointer]
+                - paragraph [ref=e44] [cursor=pointer]: Valves
+              - link "Pipes And Tubes-category Pipes And Tubes" [ref=e45] [cursor=pointer]:
+                - /url: https://pipex.ai/products/pipes-and-tubes
+                - img "Pipes And Tubes-category" [ref=e46] [cursor=pointer]
+                - paragraph [ref=e47] [cursor=pointer]: Pipes And Tubes
+              - link "Gasket-category Gasket" [ref=e48] [cursor=pointer]:
+                - /url: https://pipex.ai/products/gasket
+                - img "Gasket-category" [ref=e49] [cursor=pointer]
+                - paragraph [ref=e50] [cursor=pointer]: Gasket
+              - link "Sheet-category Sheet" [ref=e51] [cursor=pointer]:
+                - /url: https://pipex.ai/products/sheet
+                - img "Sheet-category" [ref=e52] [cursor=pointer]
+                - paragraph [ref=e53] [cursor=pointer]: Sheet
+              - link "Fasteners-category Fasteners" [ref=e54] [cursor=pointer]:
+                - /url: https://pipex.ai/products/fasteners
+                - img "Fasteners-category" [ref=e55] [cursor=pointer]
+                - paragraph [ref=e56] [cursor=pointer]: Fasteners
+              - link "Flanges-category Flanges" [ref=e57] [cursor=pointer]:
+                - /url: https://pipex.ai/products/flanges
+                - img "Flanges-category" [ref=e58] [cursor=pointer]
+                - paragraph [ref=e59] [cursor=pointer]: Flanges
+              - link "Plates-category Plates" [ref=e60] [cursor=pointer]:
+                - /url: https://pipex.ai/products/plates
+                - img "Plates-category" [ref=e61] [cursor=pointer]
+                - paragraph [ref=e62] [cursor=pointer]: Plates
+            - generic [ref=e63]:
+              - generic [ref=e64]:
+                - heading "Reliable Bulk Purchasing" [level=1] [ref=e65]:
+                  - text: Reliable Bulk
+                  - generic [ref=e66]: Purchasing
+                - button "Drop your request" [active] [ref=e67] [cursor=pointer]
+              - generic [ref=e69]:
+                - img "One of the Most Trusted B2B Market Place" [ref=e72]
+                - img [ref=e74] [cursor=pointer]
+                - img [ref=e77] [cursor=pointer]
+          - generic [ref=e80]:
+            - generic [ref=e83]:
+              - img [ref=e84]
+              - heading "Get Instant Quotation" [level=3] [ref=e86]
+            - generic [ref=e87]:
+              - generic [ref=e88]: Full Name*
+              - textbox [ref=e89]
+            - generic [ref=e90]:
+              - combobox [ref=e91]:
+                - option "IN + 91" [selected]
+                - option "AD + 376"
+                - option "AE + 971"
+                - option "AF + 93"
+                - option "AG + 1-268"
+                - option "AI + 1-264"
+                - option "AL + 355"
+                - option "AM + 374"
+                - option "AO + 244"
+                - option "AQ + 672"
+                - option "AR + 54"
+                - option "AS + 1-684"
+                - option "AT + 43"
+                - option "AU + 61"
+                - option "AW + 297"
+                - option "AX + 358"
+                - option "AZ + 994"
+                - option "BA + 387"
+                - option "BB + 1-246"
+                - option "BD + 880"
+                - option "BE + 32"
+                - option "BF + 226"
+                - option "BG + 359"
+                - option "BH + 973"
+                - option "BI + 257"
+                - option "BJ + 229"
+                - option "BL + 590"
+                - option "BM + 1-441"
+                - option "BN + 673"
+                - option "BO + 591"
+                - option "BR + 55"
+                - option "BS + 1-242"
+                - option "BT + 975"
+                - option "BV + 47"
+                - option "BW + 267"
+                - option "BY + 375"
+                - option "BZ + 501"
+                - option "CA + 1"
+                - option "CC + 61"
+                - option "CD + 243"
+                - option "CF + 236"
+                - option "CG + 242"
+                - option "CH + 41"
+                - option "CI + 225"
+                - option "CK + 682"
+                - option "CL + 56"
+                - option "CM + 237"
+                - option "CN + 86"
+                - option "CO + 57"
+                - option "CR + 506"
+                - option "CU + 53"
+                - option "CV + 238"
+                - option "CW + 599"
+                - option "CX + 61"
+                - option "CY + 357"
+                - option "CZ + 420"
+                - option "DE + 49"
+                - option "DJ + 253"
+                - option "DK + 45"
+                - option "DM + 1-767"
+                - option "DO + 1-809"
+                - option "DZ + 213"
+                - option "EC + 593"
+                - option "EE + 372"
+                - option "EG + 20"
+                - option "EH + 212"
+                - option "ER + 291"
+                - option "ES + 34"
+                - option "ET + 251"
+                - option "FI + 358"
+                - option "FJ + 679"
+                - option "FK + 500"
+                - option "FM + 691"
+                - option "FO + 298"
+                - option "FR + 33"
+                - option "GA + 241"
+                - option "GB + 44"
+                - option "GD + 1-473"
+                - option "GE + 995"
+                - option "GF + 594"
+                - option "GG + 44"
+                - option "GH + 233"
+                - option "GI + 350"
+                - option "GL + 299"
+                - option "GM + 220"
+                - option "GN + 224"
+                - option "GP + 590"
+                - option "GQ + 240"
+                - option "GR + 30"
+                - option "GS + 500"
+                - option "GT + 502"
+                - option "GU + 1-671"
+                - option "GW + 245"
+                - option "GY + 592"
+                - option "HK + 852"
+                - option "HM + 672"
+                - option "HN + 504"
+                - option "HR + 385"
+                - option "HT + 509"
+                - option "HU + 36"
+                - option "ID + 62"
+                - option "IE + 353"
+                - option "IL + 972"
+                - option "IM + 44"
+                - option "IO + 246"
+                - option "IQ + 964"
+                - option "IR + 98"
+                - option "IS + 354"
+                - option "IT + 39"
+                - option "JE + 44"
+                - option "JM + 1-876"
+                - option "JO + 962"
+                - option "JP + 81"
+                - option "KE + 254"
+                - option "KG + 996"
+                - option "KH + 855"
+                - option "KI + 686"
+                - option "KM + 269"
+                - option "KN + 1-869"
+                - option "KP + 850"
+                - option "KR + 82"
+                - option "KW + 965"
+                - option "KY + 1-345"
+                - option "KZ + 7"
+                - option "LA + 856"
+                - option "LB + 961"
+                - option "LC + 1-758"
+                - option "LI + 423"
+                - option "LK + 94"
+                - option "LR + 231"
+                - option "LS + 266"
+                - option "LT + 370"
+                - option "LU + 352"
+                - option "LV + 371"
+                - option "LY + 218"
+                - option "MA + 212"
+                - option "MC + 377"
+                - option "MD + 373"
+                - option "ME + 382"
+                - option "MF + 590"
+                - option "MG + 261"
+                - option "MH + 692"
+                - option "MK + 389"
+                - option "ML + 223"
+                - option "MM + 95"
+                - option "MN + 976"
+                - option "MO + 853"
+                - option "MP + 1-670"
+                - option "MQ + 596"
+                - option "MR + 222"
+                - option "MS + 1-664"
+                - option "MT + 356"
+                - option "MU + 230"
+                - option "MV + 960"
+                - option "MW + 265"
+                - option "MX + 52"
+                - option "MY + 60"
+                - option "MZ + 258"
+                - option "NA + 264"
+                - option "NC + 687"
+                - option "NE + 227"
+                - option "NF + 672"
+                - option "NG + 234"
+                - option "NI + 505"
+                - option "NL + 31"
+                - option "NO + 47"
+                - option "NP + 977"
+                - option "NR + 674"
+                - option "NU + 683"
+                - option "NZ + 64"
+                - option "OM + 968"
+                - option "PA + 507"
+                - option "PE + 51"
+                - option "PF + 689"
+                - option "PG + 675"
+                - option "PH + 63"
+                - option "PK + 92"
+                - option "PL + 48"
+                - option "PM + 508"
+                - option "PN + 870"
+                - option "PR + 1"
+                - option "PS + 970"
+                - option "PT + 351"
+                - option "PW + 680"
+                - option "PY + 595"
+                - option "QA + 974"
+                - option "RE + 262"
+                - option "RO + 40"
+                - option "RS + 381"
+                - option "RU + 7"
+                - option "RW + 250"
+                - option "SA + 966"
+                - option "SB + 677"
+                - option "SC + 248"
+                - option "SD + 249"
+                - option "SE + 46"
+                - option "SG + 65"
+                - option "SH + 290"
+                - option "SI + 386"
+                - option "SJ + 47"
+                - option "SK + 421"
+                - option "SL + 232"
+                - option "SM + 378"
+                - option "SN + 221"
+                - option "SO + 252"
+                - option "SR + 597"
+                - option "SS + 211"
+                - option "ST + 239"
+                - option "SV + 503"
+                - option "SX + 1-721"
+                - option "SY + 963"
+                - option "SZ + 268"
+                - option "TC + 1-649"
+                - option "TD + 235"
+                - option "TF + 262"
+                - option "TG + 228"
+                - option "TH + 66"
+                - option "TJ + 992"
+                - option "TK + 690"
+                - option "TL + 670"
+                - option "TM + 993"
+                - option "TN + 216"
+                - option "TO + 676"
+                - option "TR + 90"
+                - option "TT + 1-868"
+                - option "TV + 688"
+                - option "TW + 886"
+                - option "TZ + 255"
+                - option "UA + 380"
+                - option "UG + 256"
+                - option "US + 1"
+                - option "UY + 598"
+                - option "UZ + 998"
+                - option "VA + 379"
+                - option "VC + 1-784"
+                - option "VE + 58"
+                - option "VG + 1-284"
+                - option "VI + 1-340"
+                - option "VN + 84"
+                - option "VU + 678"
+                - option "WF + 681"
+                - option "WS + 685"
+                - option "XK + 383"
+                - option "YE + 967"
+                - option "YT + 262"
+                - option "ZA + 27"
+                - option "ZM + 260"
+                - option "ZW + 263"
+              - generic [ref=e92]:
+                - generic [ref=e93]: Mobile Number*
+                - textbox [ref=e94]
+            - generic [ref=e95]:
+              - generic [ref=e96]: Email Address*
+              - textbox [ref=e97]
+            - generic [ref=e100] [cursor=pointer]:
+              - generic [ref=e101] [cursor=pointer]: "--- Select Category ---"
+              - img [ref=e103] [cursor=pointer]
+            - generic [ref=e106]:
+              - paragraph [ref=e108]
+              - generic: Write or paste your requirements here ....
+            - generic [ref=e109]:
+              - generic [ref=e110]:
+                - generic [ref=e111]: Upload Document
+                - button "Upload Document" [ref=e112] [cursor=pointer]
+              - paragraph [ref=e113]: "File Size: Less than 10MB"
+            - generic [ref=e114]:
+              - generic [ref=e115]: What is 5 + 2?
+              - generic [ref=e116]:
+                - generic [ref=e117]: Enter your answer*
+                - textbox [ref=e118]
+            - generic [ref=e119]:
+              - generic [ref=e120]: First Name (required)*
+              - textbox "Enter your First Name*" [ref=e121]
+            - button "Send inquiry Faster response <10 min" [ref=e122] [cursor=pointer]:
+              - generic [ref=e123] [cursor=pointer]: Send inquiry
+              - generic [ref=e124] [cursor=pointer]: Faster response <10 min
+        - generic [ref=e125]:
+          - heading "Pipex.ai Popular Products" [level=2] [ref=e128]:
+            - generic [ref=e129]: Pipex.ai
+            - text: Popular Products
+          - generic [ref=e130]:
+            - 'link "Peek Fasteners Manufacturers India ₹31 Min. order: 500 Items Peek Fasteners Manufacturers India Size : M2 to M12 Type : Custom Fasteners, Nut Standard : Din, Iso, Jis, Gb, Is, Bs, Astm View More Ananka Group 2 yrs flag IN5.0 (500) Whatsapp Get Quote" [ref=e131] [cursor=pointer]':
+              - /url: https://pipex.ai/product/peek-fasteners-manufacturers-india-1011.html
+              - img "Peek Fasteners Manufacturers India" [ref=e133] [cursor=pointer]
+              - generic [ref=e134] [cursor=pointer]:
+                - paragraph [ref=e135] [cursor=pointer]: ₹31
+                - generic [ref=e136] [cursor=pointer]: "Min. order: 500 Items"
+                - paragraph [ref=e137] [cursor=pointer]: Peek Fasteners Manufacturers India
+                - generic [ref=e138] [cursor=pointer]:
+                  - paragraph [ref=e139] [cursor=pointer]:
+                    - generic [ref=e140] [cursor=pointer]: "Size :"
+                    - text: M2 to M12
+                  - paragraph [ref=e141] [cursor=pointer]:
+                    - generic [ref=e142] [cursor=pointer]: "Type :"
+                    - text: Custom Fasteners, Nut
+                  - paragraph [ref=e143] [cursor=pointer]:
+                    - generic [ref=e144] [cursor=pointer]: "Standard :"
+                    - text: Din, Iso, Jis, Gb, Is, Bs, Astm
+                - button "View More" [ref=e145] [cursor=pointer]
+                - generic [ref=e146] [cursor=pointer]:
+                  - img [ref=e147] [cursor=pointer]
+                  - paragraph [ref=e150] [cursor=pointer]: Ananka Group
+                - generic [ref=e151] [cursor=pointer]:
+                  - generic [ref=e152] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e153] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e154] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e155] [cursor=pointer]
+                  - generic [ref=e157] [cursor=pointer]: (500)
+              - generic [ref=e158] [cursor=pointer]:
+                - link "Whatsapp" [ref=e159] [cursor=pointer]:
+                  - /url: https://wa.me/+918369074984?text=Peek Fasteners Manufacturers India%0D%0Ahttps://pipex.ai/product/peek-fasteners-manufacturers-india-1011.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e160] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e161] [cursor=pointer]
+                - link "Get Quote" [ref=e163] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e164] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e165] [cursor=pointer]
+            - 'link "Nuts Supplier In India ₹38 Min. order: 450 Items Nuts Manufacturers In India Size : M3 – M56 | 3/6″ to 2″ | Custom Sizes Type : Nut, Bolt, Screw, Washer, Rivet, Threaded Rod, Studs, Coated, Nails, Custom Fasteners Standard : Din, Iso, Jis, Gb, Is, Bs, Astm View More Ananka Group 2 yrs flag IN5.0 (500) Whatsapp Get Quote" [ref=e168] [cursor=pointer]':
+              - /url: https://pipex.ai/product/nuts-manufacturers-in-india-1011.html
+              - img "Nuts Supplier In India" [ref=e170] [cursor=pointer]
+              - generic [ref=e171] [cursor=pointer]:
+                - paragraph [ref=e172] [cursor=pointer]: ₹38
+                - generic [ref=e173] [cursor=pointer]: "Min. order: 450 Items"
+                - paragraph [ref=e174] [cursor=pointer]: Nuts Manufacturers In India
+                - generic [ref=e175] [cursor=pointer]:
+                  - paragraph [ref=e176] [cursor=pointer]:
+                    - generic [ref=e177] [cursor=pointer]: "Size :"
+                    - text: M3 – M56 | 3/6″ to 2″ | Custom Sizes
+                  - paragraph [ref=e178] [cursor=pointer]:
+                    - generic [ref=e179] [cursor=pointer]: "Type :"
+                    - text: Nut, Bolt, Screw, Washer, Rivet, Threaded Rod, Studs, Coated, Nails, Custom Fasteners
+                  - paragraph [ref=e180] [cursor=pointer]:
+                    - generic [ref=e181] [cursor=pointer]: "Standard :"
+                    - text: Din, Iso, Jis, Gb, Is, Bs, Astm
+                - button "View More" [ref=e182] [cursor=pointer]
+                - generic [ref=e183] [cursor=pointer]:
+                  - img [ref=e184] [cursor=pointer]
+                  - paragraph [ref=e187] [cursor=pointer]: Ananka Group
+                - generic [ref=e188] [cursor=pointer]:
+                  - generic [ref=e189] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e190] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e191] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e192] [cursor=pointer]
+                  - generic [ref=e194] [cursor=pointer]: (500)
+              - generic [ref=e195] [cursor=pointer]:
+                - link "Whatsapp" [ref=e196] [cursor=pointer]:
+                  - /url: https://wa.me/+918369074984?text=Nuts Manufacturers In India%0D%0Ahttps://pipex.ai/product/nuts-manufacturers-in-india-1011.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e197] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e198] [cursor=pointer]
+                - link "Get Quote" [ref=e200] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e201] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e202] [cursor=pointer]
+            - 'link "Threaded Flanges Manufacturer In India ₹48 Min. order: 250 Items Threaded Flanges Manufacturer In India Flanges Types : Slip On, Weld Neck, Long Weld Neck, Threaded, Blind, Companion, Lap Joint Class : 150 Lbs, 300 Lbs, 600 Lbs, 900 Lbs, 1500 Lbs, 2500 Lbs Asa 150, Asa 300, Pn 6, 10, 16, 25, 40, 64, 100, 160 Size : 1/2″ (15 Nb), 48″ (1200nb) Dn10~dn5000 View More Nitech Stainless Inc 2 yrs flag IN5.0 (20) Whatsapp Get Quote" [ref=e205] [cursor=pointer]':
+              - /url: https://pipex.ai/product/threaded-flanges-manufacturer-in-india-1010.html
+              - img "Threaded Flanges Manufacturer In India" [ref=e207] [cursor=pointer]
+              - generic [ref=e208] [cursor=pointer]:
+                - paragraph [ref=e209] [cursor=pointer]: ₹48
+                - generic [ref=e210] [cursor=pointer]: "Min. order: 250 Items"
+                - paragraph [ref=e211] [cursor=pointer]: Threaded Flanges Manufacturer In India
+                - generic [ref=e212] [cursor=pointer]:
+                  - paragraph [ref=e213] [cursor=pointer]:
+                    - generic [ref=e214] [cursor=pointer]: "Flanges Types :"
+                    - text: Slip On, Weld Neck, Long Weld Neck, Threaded, Blind, Companion, Lap Joint
+                  - paragraph [ref=e215] [cursor=pointer]:
+                    - generic [ref=e216] [cursor=pointer]: "Class :"
+                    - text: 150 Lbs, 300 Lbs, 600 Lbs, 900 Lbs, 1500 Lbs, 2500 Lbs Asa 150, Asa 300, Pn 6, 10, 16, 25, 40, 64, 100, 160
+                  - paragraph [ref=e217] [cursor=pointer]:
+                    - generic [ref=e218] [cursor=pointer]: "Size :"
+                    - text: 1/2″ (15 Nb), 48″ (1200nb) Dn10~dn5000
+                - button "View More" [ref=e219] [cursor=pointer]
+                - generic [ref=e220] [cursor=pointer]:
+                  - img [ref=e221] [cursor=pointer]
+                  - paragraph [ref=e224] [cursor=pointer]: Nitech Stainless Inc
+                - generic [ref=e225] [cursor=pointer]:
+                  - generic [ref=e226] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e227] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e228] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e229] [cursor=pointer]
+                  - generic [ref=e231] [cursor=pointer]: (20)
+              - generic [ref=e232] [cursor=pointer]:
+                - link "Whatsapp" [ref=e233] [cursor=pointer]:
+                  - /url: https://wa.me/91808090990?text=Threaded Flanges Manufacturer In India%0D%0Ahttps://pipex.ai/product/threaded-flanges-manufacturer-in-india-1010.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e234] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e235] [cursor=pointer]
+                - link "Get Quote" [ref=e237] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e238] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e239] [cursor=pointer]
+            - 'link "Alloy 20 Pipes Manufacturers In India ₹57 Min. order: 250 Items Alloy 20 Pipes Specifications : Astm, Asme, Din, Nfa, Jis Thickness : 4.0mm, 100mm Pipes Size : 1/8” Nb, 24” Nb, 1/4” Od, 24” Od Sizes View More Sagar Steel Corporation 2 yrs flag IN5.0 (24) Whatsapp Get Quote" [ref=e242] [cursor=pointer]':
+              - /url: https://pipex.ai/product/alloy-20-pipes-1018.html
+              - img "Alloy 20 Pipes Manufacturers In India" [ref=e244] [cursor=pointer]
+              - generic [ref=e245] [cursor=pointer]:
+                - paragraph [ref=e246] [cursor=pointer]: ₹57
+                - generic [ref=e247] [cursor=pointer]: "Min. order: 250 Items"
+                - paragraph [ref=e248] [cursor=pointer]: Alloy 20 Pipes
+                - generic [ref=e249] [cursor=pointer]:
+                  - paragraph [ref=e250] [cursor=pointer]:
+                    - generic [ref=e251] [cursor=pointer]: "Specifications :"
+                    - text: Astm, Asme, Din, Nfa, Jis
+                  - paragraph [ref=e252] [cursor=pointer]:
+                    - generic [ref=e253] [cursor=pointer]: "Thickness :"
+                    - text: 4.0mm, 100mm
+                  - paragraph [ref=e254] [cursor=pointer]:
+                    - generic [ref=e255] [cursor=pointer]: "Pipes Size :"
+                    - text: 1/8” Nb, 24” Nb, 1/4” Od, 24” Od Sizes
+                - button "View More" [ref=e256] [cursor=pointer]
+                - generic [ref=e257] [cursor=pointer]:
+                  - img [ref=e258] [cursor=pointer]
+                  - paragraph [ref=e261] [cursor=pointer]: Sagar Steel Corporation
+                - generic [ref=e262] [cursor=pointer]:
+                  - generic [ref=e263] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e264] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e265] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e266] [cursor=pointer]
+                  - generic [ref=e268] [cursor=pointer]: (24)
+              - generic [ref=e269] [cursor=pointer]:
+                - link "Whatsapp" [ref=e270] [cursor=pointer]:
+                  - /url: https://wa.me/919920177883?text=Alloy 20 Pipes%0D%0Ahttps://pipex.ai/product/alloy-20-pipes-1018.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e271] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e272] [cursor=pointer]
+                - link "Get Quote" [ref=e274] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e275] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e276] [cursor=pointer]
+            - 'link "Ball Type Check Valve ₹66 Min. order: 250 Items Ball Type Check Valves Manufacturer In India Size range : 1, 4 2 Pressure Rating : Ansi Class 150, 300, 600, 900, 1500, 2500 / Pn 10, Pn 16, Pn 25, Pn 40, Pn 63, Pn 100 Trim Material : Stainless Steel View More Ridhiman Alloys 2 yrs flag IN5.0 (10) Whatsapp Get Quote" [ref=e279] [cursor=pointer]':
+              - /url: https://pipex.ai/product/ball-type-check-valves-manufacturer-in-india-1025.html
+              - img "Ball Type Check Valve" [ref=e281] [cursor=pointer]
+              - generic [ref=e282] [cursor=pointer]:
+                - paragraph [ref=e283] [cursor=pointer]: ₹66
+                - generic [ref=e284] [cursor=pointer]: "Min. order: 250 Items"
+                - paragraph [ref=e285] [cursor=pointer]: Ball Type Check Valves Manufacturer In India
+                - generic [ref=e286] [cursor=pointer]:
+                  - paragraph [ref=e287] [cursor=pointer]:
+                    - generic [ref=e288] [cursor=pointer]: "Size range :"
+                    - text: 1, 4 2
+                  - paragraph [ref=e289] [cursor=pointer]:
+                    - generic [ref=e290] [cursor=pointer]: "Pressure Rating :"
+                    - text: Ansi Class 150, 300, 600, 900, 1500, 2500 / Pn 10, Pn 16, Pn 25, Pn 40, Pn 63, Pn 100
+                  - paragraph [ref=e291] [cursor=pointer]:
+                    - generic [ref=e292] [cursor=pointer]: "Trim Material :"
+                    - text: Stainless Steel
+                - button "View More" [ref=e293] [cursor=pointer]
+                - generic [ref=e294] [cursor=pointer]:
+                  - img [ref=e295] [cursor=pointer]
+                  - paragraph [ref=e298] [cursor=pointer]: Ridhiman Alloys
+                - generic [ref=e299] [cursor=pointer]:
+                  - generic [ref=e300] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e301] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e302] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e303] [cursor=pointer]
+                  - generic [ref=e305] [cursor=pointer]: (10)
+              - generic [ref=e306] [cursor=pointer]:
+                - link "Whatsapp" [ref=e307] [cursor=pointer]:
+                  - /url: https://wa.me/919930416916?text=Ball Type Check Valves Manufacturer In India%0D%0Ahttps://pipex.ai/product/ball-type-check-valves-manufacturer-in-india-1025.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e308] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e309] [cursor=pointer]
+                - link "Get Quote" [ref=e311] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e312] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e313] [cursor=pointer]
+            - 'link "Stainless Steel Sheet Supplier In India ₹75 Min. order: 100 Items Stainless Steel Sheet Size range : 1000 Mm X 2000mm, 1220mm X 2440mm, 4'' X 8'', 1250mm X 2500mm, 1500mm X 3000mm To 6000mm, 2000mm X 4000mm To 6000mm Range : 5mm, 150mm Thickness : 4.0mm, 100mm View More R H Alloys 2 yrs flag IN5.0 (16) Whatsapp Get Quote" [ref=e316] [cursor=pointer]':
+              - /url: https://pipex.ai/product/stainless-steel-sheet-1009.html
+              - img "Stainless Steel Sheet Supplier In India" [ref=e318] [cursor=pointer]
+              - generic [ref=e319] [cursor=pointer]:
+                - paragraph [ref=e320] [cursor=pointer]: ₹75
+                - generic [ref=e321] [cursor=pointer]: "Min. order: 100 Items"
+                - paragraph [ref=e322] [cursor=pointer]: Stainless Steel Sheet
+                - generic [ref=e323] [cursor=pointer]:
+                  - paragraph [ref=e324] [cursor=pointer]:
+                    - generic [ref=e325] [cursor=pointer]: "Size range :"
+                    - text: 1000 Mm X 2000mm, 1220mm X 2440mm, 4' X 8', 1250mm X 2500mm, 1500mm X 3000mm To 6000mm, 2000mm X 4000mm To 6000mm
+                  - paragraph [ref=e326] [cursor=pointer]:
+                    - generic [ref=e327] [cursor=pointer]: "Range :"
+                    - text: 5mm, 150mm
+                  - paragraph [ref=e328] [cursor=pointer]:
+                    - generic [ref=e329] [cursor=pointer]: "Thickness :"
+                    - text: 4.0mm, 100mm
+                - button "View More" [ref=e330] [cursor=pointer]
+                - generic [ref=e331] [cursor=pointer]:
+                  - img [ref=e332] [cursor=pointer]
+                  - paragraph [ref=e335] [cursor=pointer]: R H Alloys
+                - generic [ref=e336] [cursor=pointer]:
+                  - generic [ref=e337] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e338] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e339] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e340] [cursor=pointer]
+                  - generic [ref=e342] [cursor=pointer]: (16)
+              - generic [ref=e343] [cursor=pointer]:
+                - link "Whatsapp" [ref=e344] [cursor=pointer]:
+                  - /url: https://wa.me/917045501954?text=Stainless Steel Sheet%0D%0Ahttps://pipex.ai/product/stainless-steel-sheet-1009.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e345] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e346] [cursor=pointer]
+                - link "Get Quote" [ref=e348] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e349] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e350] [cursor=pointer]
+            - 'link "Globe Valve ₹83 Min. order: 200 Items Globe Valve Manufacturers In India Size range : 4 2 Pressure Rating : Ansi Class 150, Pn 16, 300, 600, 900, 1500, 2500 / Pn 10, Pn 25, Pn 40, Pn 63 Trim Material : Stainless Steel View More Ridhiman Alloys 2 yrs flag IN5.0 (10) Whatsapp Get Quote" [ref=e353] [cursor=pointer]':
+              - /url: https://pipex.ai/product/globe-valve-manufacturers-in-india-1025.html
+              - img "Globe Valve" [ref=e355] [cursor=pointer]
+              - generic [ref=e356] [cursor=pointer]:
+                - paragraph [ref=e357] [cursor=pointer]: ₹83
+                - generic [ref=e358] [cursor=pointer]: "Min. order: 200 Items"
+                - paragraph [ref=e359] [cursor=pointer]: Globe Valve Manufacturers In India
+                - generic [ref=e360] [cursor=pointer]:
+                  - paragraph [ref=e361] [cursor=pointer]:
+                    - generic [ref=e362] [cursor=pointer]: "Size range :"
+                    - text: 4 2
+                  - paragraph [ref=e363] [cursor=pointer]:
+                    - generic [ref=e364] [cursor=pointer]: "Pressure Rating :"
+                    - text: Ansi Class 150, Pn 16, 300, 600, 900, 1500, 2500 / Pn 10, Pn 25, Pn 40, Pn 63
+                  - paragraph [ref=e365] [cursor=pointer]:
+                    - generic [ref=e366] [cursor=pointer]: "Trim Material :"
+                    - text: Stainless Steel
+                - button "View More" [ref=e367] [cursor=pointer]
+                - generic [ref=e368] [cursor=pointer]:
+                  - img [ref=e369] [cursor=pointer]
+                  - paragraph [ref=e372] [cursor=pointer]: Ridhiman Alloys
+                - generic [ref=e373] [cursor=pointer]:
+                  - generic [ref=e374] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e375] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e376] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e377] [cursor=pointer]
+                  - generic [ref=e379] [cursor=pointer]: (10)
+              - generic [ref=e380] [cursor=pointer]:
+                - link "Whatsapp" [ref=e381] [cursor=pointer]:
+                  - /url: https://wa.me/919930416916?text=Globe Valve Manufacturers In India%0D%0Ahttps://pipex.ai/product/globe-valve-manufacturers-in-india-1025.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e382] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e383] [cursor=pointer]
+                - link "Get Quote" [ref=e385] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e386] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e387] [cursor=pointer]
+            - 'link "Bolts Suppliers In India ₹79 Min. order: 500 Items Bolts Size : M 02 to M 1.60, Custom Sizes Type : Bolt Standard : Din, Iso, Jis, Gb, Is, Bs, Astm View More Ananka Group 2 yrs flag IN5.0 (500) Whatsapp Get Quote" [ref=e390] [cursor=pointer]':
+              - /url: https://pipex.ai/product/bolts-1011.html
+              - img "Bolts Suppliers In India" [ref=e392] [cursor=pointer]
+              - generic [ref=e393] [cursor=pointer]:
+                - paragraph [ref=e394] [cursor=pointer]: ₹79
+                - generic [ref=e395] [cursor=pointer]: "Min. order: 500 Items"
+                - paragraph [ref=e396] [cursor=pointer]: Bolts
+                - generic [ref=e397] [cursor=pointer]:
+                  - paragraph [ref=e398] [cursor=pointer]:
+                    - generic [ref=e399] [cursor=pointer]: "Size :"
+                    - text: M 02 to M 1.60, Custom Sizes
+                  - paragraph [ref=e400] [cursor=pointer]:
+                    - generic [ref=e401] [cursor=pointer]: "Type :"
+                    - text: Bolt
+                  - paragraph [ref=e402] [cursor=pointer]:
+                    - generic [ref=e403] [cursor=pointer]: "Standard :"
+                    - text: Din, Iso, Jis, Gb, Is, Bs, Astm
+                - button "View More" [ref=e404] [cursor=pointer]
+                - generic [ref=e405] [cursor=pointer]:
+                  - img [ref=e406] [cursor=pointer]
+                  - paragraph [ref=e409] [cursor=pointer]: Ananka Group
+                - generic [ref=e410] [cursor=pointer]:
+                  - generic [ref=e411] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e412] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e413] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e414] [cursor=pointer]
+                  - generic [ref=e416] [cursor=pointer]: (500)
+              - generic [ref=e417] [cursor=pointer]:
+                - link "Whatsapp" [ref=e418] [cursor=pointer]:
+                  - /url: https://wa.me/+918369074984?text=Bolts%0D%0Ahttps://pipex.ai/product/bolts-1011.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e419] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e420] [cursor=pointer]
+                - link "Get Quote" [ref=e422] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e423] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e424] [cursor=pointer]
+            - 'link "Carbon Steel Flange Manufacturer In India ₹12 Min. order: 100 Items Carbon Steel Flange Manufacturer In India Flanges Types : Slip On, Weld Neck, Long Weld Neck, Threaded, Blind, Companion, Lap Joint Class : 150 Lbs, 300 Lbs, 600 Lbs, 900 Lbs, 1500 Lbs, 2500 Lbs Asa 150 Size : 1/2″ (15 Nb), 48″ (1200nb) Dn10~dn5000 View More Nitech Stainless Inc 2 yrs flag IN5.0 (20) Whatsapp Get Quote" [ref=e427] [cursor=pointer]':
+              - /url: https://pipex.ai/product/carbon-steel-flange-manufacturer-in-india-1010.html
+              - img "Carbon Steel Flange Manufacturer In India" [ref=e429] [cursor=pointer]
+              - generic [ref=e430] [cursor=pointer]:
+                - paragraph [ref=e431] [cursor=pointer]: ₹12
+                - generic [ref=e432] [cursor=pointer]: "Min. order: 100 Items"
+                - paragraph [ref=e433] [cursor=pointer]: Carbon Steel Flange Manufacturer In India
+                - generic [ref=e434] [cursor=pointer]:
+                  - paragraph [ref=e435] [cursor=pointer]:
+                    - generic [ref=e436] [cursor=pointer]: "Flanges Types :"
+                    - text: Slip On, Weld Neck, Long Weld Neck, Threaded, Blind, Companion, Lap Joint
+                  - paragraph [ref=e437] [cursor=pointer]:
+                    - generic [ref=e438] [cursor=pointer]: "Class :"
+                    - text: 150 Lbs, 300 Lbs, 600 Lbs, 900 Lbs, 1500 Lbs, 2500 Lbs Asa 150
+                  - paragraph [ref=e439] [cursor=pointer]:
+                    - generic [ref=e440] [cursor=pointer]: "Size :"
+                    - text: 1/2″ (15 Nb), 48″ (1200nb) Dn10~dn5000
+                - button "View More" [ref=e441] [cursor=pointer]
+                - generic [ref=e442] [cursor=pointer]:
+                  - img [ref=e443] [cursor=pointer]
+                  - paragraph [ref=e446] [cursor=pointer]: Nitech Stainless Inc
+                - generic [ref=e447] [cursor=pointer]:
+                  - generic [ref=e448] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e449] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e450] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e451] [cursor=pointer]
+                  - generic [ref=e453] [cursor=pointer]: (20)
+              - generic [ref=e454] [cursor=pointer]:
+                - link "Whatsapp" [ref=e455] [cursor=pointer]:
+                  - /url: https://wa.me/91808090990?text=Carbon Steel Flange Manufacturer In India%0D%0Ahttps://pipex.ai/product/carbon-steel-flange-manufacturer-in-india-1010.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e456] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e457] [cursor=pointer]
+                - link "Get Quote" [ref=e459] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e460] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e461] [cursor=pointer]
+            - 'link "High Quality Weld Neck Flanges Manufacturer In India ₹17 Min. order: 200 Items Weld Neck Flanges Manufacturer In India Flanges Types : Slip On, Weld Neck, Long Weld Neck, Threaded, Blind, Companion, Lap Joint, Slip On, Weld Neck, Long Weld Neck, Threaded, Blind, Lap Joint, Companion Class : 150 Lbs, 300 Lbs, 600 Lbs, 900 Lbs, 1500 Lbs, 2500 Lbs Asa 150, Asa 300, Pn 6, 10, 16, 40, 64, 100, 160, 25, 150 Lbs, Pn 6, 300 Lbs, 600 Lbs, 900 Lbs, 1500 Lbs, 2500 Lbs Asa 150, Asa 300 Size : 48″ (1200nb) Dn10~dn5000, 1/2″ (15 Nb), 1/2″ (15 Nb), 48″ (1200nb) Dn10~dn5000 View More Nitech Stainless Inc 2 yrs flag IN5.0 (20) Whatsapp Get Quote" [ref=e464] [cursor=pointer]':
+              - /url: https://pipex.ai/product/weld-neck-flanges-manufacturer-in-india-1010.html
+              - img "High Quality Weld Neck Flanges Manufacturer In India" [ref=e466] [cursor=pointer]
+              - generic [ref=e467] [cursor=pointer]:
+                - paragraph [ref=e468] [cursor=pointer]: ₹17
+                - generic [ref=e469] [cursor=pointer]: "Min. order: 200 Items"
+                - paragraph [ref=e470] [cursor=pointer]: Weld Neck Flanges Manufacturer In India
+                - generic [ref=e471] [cursor=pointer]:
+                  - paragraph [ref=e472] [cursor=pointer]:
+                    - generic [ref=e473] [cursor=pointer]: "Flanges Types :"
+                    - text: Slip On, Weld Neck, Long Weld Neck, Threaded, Blind, Companion, Lap Joint, Slip On, Weld Neck, Long Weld Neck, Threaded, Blind, Lap Joint, Companion
+                  - paragraph [ref=e474] [cursor=pointer]:
+                    - generic [ref=e475] [cursor=pointer]: "Class :"
+                    - text: 150 Lbs, 300 Lbs, 600 Lbs, 900 Lbs, 1500 Lbs, 2500 Lbs Asa 150, Asa 300, Pn 6, 10, 16, 40, 64, 100, 160, 25, 150 Lbs, Pn 6, 300 Lbs, 600 Lbs, 900 Lbs, 1500 Lbs, 2500 Lbs Asa 150, Asa 300
+                  - paragraph [ref=e476] [cursor=pointer]:
+                    - generic [ref=e477] [cursor=pointer]: "Size :"
+                    - text: 48″ (1200nb) Dn10~dn5000, 1/2″ (15 Nb), 1/2″ (15 Nb), 48″ (1200nb) Dn10~dn5000
+                - button "View More" [ref=e478] [cursor=pointer]
+                - generic [ref=e479] [cursor=pointer]:
+                  - img [ref=e480] [cursor=pointer]
+                  - paragraph [ref=e483] [cursor=pointer]: Nitech Stainless Inc
+                - generic [ref=e484] [cursor=pointer]:
+                  - generic [ref=e485] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e486] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e487] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e488] [cursor=pointer]
+                  - generic [ref=e490] [cursor=pointer]: (20)
+              - generic [ref=e491] [cursor=pointer]:
+                - link "Whatsapp" [ref=e492] [cursor=pointer]:
+                  - /url: https://wa.me/91808090990?text=Weld Neck Flanges Manufacturer In India%0D%0Ahttps://pipex.ai/product/weld-neck-flanges-manufacturer-in-india-1010.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e493] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e494] [cursor=pointer]
+                - link "Get Quote" [ref=e496] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e497] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e498] [cursor=pointer]
+          - link "View more" [ref=e502] [cursor=pointer]:
+            - /url: /popular-products
+            - button "View more" [ref=e503] [cursor=pointer]:
+              - text: View more
+              - img [ref=e504] [cursor=pointer]
+        - generic [ref=e603]:
+          - heading "Industry Specific Solution Products" [level=2] [ref=e604]:
+            - generic [ref=e605]: Industry Specific
+            - text: Solution Products
+          - generic [ref=e606]:
+            - generic [ref=e607]:
+              - img "industry-img" [ref=e608]
+              - heading "Defense Industry" [level=3] [ref=e609]
+              - generic [ref=e610]:
+                - paragraph [ref=e611]: Key Products
+                - generic [ref=e612]:
+                  - img "Round Bars" [ref=e613]
+                  - link "Round Bars" [ref=e614] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/round-bars-1001.html
+                - generic [ref=e615]:
+                  - img "Bright Bars" [ref=e616]
+                  - link "Bright Bars" [ref=e617] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/bright-bars-1001.html
+                - generic [ref=e618]:
+                  - img "Butterfly Valves" [ref=e619]
+                  - link "Butterfly Valves" [ref=e620] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/butterfly-valves-1025.html
+                - generic [ref=e621]:
+                  - img "Gasket" [ref=e622]
+                  - link "Gasket" [ref=e623] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/gasket-1005.html
+                - generic [ref=e624]:
+                  - img "Gate Valves" [ref=e625]
+                  - link "Gate Valves" [ref=e626] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/gate-valves-1025.html
+                - generic [ref=e627]:
+                  - img "Alloy 20 Pipes" [ref=e628]
+                  - link "Alloy 20 Pipes" [ref=e629] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/alloy-20-pipes-1018.html
+            - generic [ref=e630]:
+              - img "industry-img" [ref=e631]
+              - heading "Electrical Industry" [level=3] [ref=e632]
+              - generic [ref=e633]:
+                - paragraph [ref=e634]: Key Products
+                - generic [ref=e635]:
+                  - img "Stainless Steel Bright Bar" [ref=e636]
+                  - link "Stainless Steel Bright Bar" [ref=e637] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/stainless-steel-bright-bar-1001.html
+                - generic [ref=e638]:
+                  - img "3lpe Coating Seamless Pipe" [ref=e639]
+                  - link "3lpe Coating Seamless Pipe" [ref=e640] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/3lpe-coating-seamless-pipe-1018.html
+                - generic [ref=e641]:
+                  - img "Inconel Sheet" [ref=e642]
+                  - link "Inconel Sheet" [ref=e643] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/inconel-sheet-1009.html
+                - generic [ref=e644]:
+                  - img "Stainless Steel Wire Mesh Manufacturers In India" [ref=e645]
+                  - link "Stainless Steel Wire Mesh Manufacturers In India" [ref=e646] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/stainless-steel-wire-mesh-manufacturers-in-india-1022.html
+                - generic [ref=e647]:
+                  - img "Carbon Steel Seamless Pipes" [ref=e648]
+                  - link "Carbon Steel Seamless Pipes" [ref=e649] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/carbon-steel-seamless-pipes-1018.html
+                - generic [ref=e650]:
+                  - img "Square Wire Mesh" [ref=e651]
+                  - link "Square Wire Mesh" [ref=e652] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/square-wire-mesh-1022.html
+            - generic [ref=e653]:
+              - img "industry-img" [ref=e654]
+              - heading "Pharmaceuticals Industry" [level=3] [ref=e655]
+              - generic [ref=e656]:
+                - paragraph [ref=e657]: Key Products
+                - generic [ref=e658]:
+                  - img "Rectangular Wire Mesh" [ref=e659]
+                  - link "Rectangular Wire Mesh" [ref=e660] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/rectangular-wire-mesh-1022.html
+                - generic [ref=e661]:
+                  - img "Plain Weave Wire Mesh Manufacturers In India" [ref=e662]
+                  - link "Plain Weave Wire Mesh Manufacturers In India" [ref=e663] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/plain-weave-wire-mesh-manufacturers-in-india-1022.html
+                - generic [ref=e664]:
+                  - img "Double Crimped Wire Mesh" [ref=e665]
+                  - link "Double Crimped Wire Mesh" [ref=e666] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/double-crimped-wire-mesh-1022.html
+                - generic [ref=e667]:
+                  - img "Ring Joint Gaskets" [ref=e668]
+                  - link "Ring Joint Gaskets" [ref=e669] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/ring-joint-gaskets-1005.html
+                - generic [ref=e670]:
+                  - img "Spiral Wound Gaskets" [ref=e671]
+                  - link "Spiral Wound Gaskets" [ref=e672] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/spiral-wound-gaskets-1005.html
+                - generic [ref=e673]:
+                  - img "Tanged Graphite Gaskets" [ref=e674]
+                  - link "Tanged Graphite Gaskets" [ref=e675] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/tanged-graphite-gaskets-1005.html
+            - generic [ref=e676]:
+              - img "industry-img" [ref=e677]
+              - heading "Oil And Gas Industries" [level=3] [ref=e678]
+              - generic [ref=e679]:
+                - paragraph [ref=e680]: Key Products
+                - generic [ref=e681]:
+                  - img "Valves" [ref=e682]
+                  - link "Valves" [ref=e683] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/valves-1025.html
+                - generic [ref=e684]:
+                  - img "Ball Valves" [ref=e685]
+                  - link "Ball Valves" [ref=e686] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/ball-valves-1025.html
+                - generic [ref=e687]:
+                  - img "Pipes And Tubes" [ref=e688]
+                  - link "Pipes And Tubes" [ref=e689] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/pipes-and-tubes-1018.html
+                - generic [ref=e690]:
+                  - img "Stainless Steel Hex Bar" [ref=e691]
+                  - link "Stainless Steel Hex Bar" [ref=e692] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/stainless-steel-hex-bar-1001.html
+                - generic [ref=e693]:
+                  - img "Flat Bar" [ref=e694]
+                  - link "Flat Bar" [ref=e695] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/flat-bar-1001.html
+                - generic [ref=e696]:
+                  - img "Stainless Steel Flat Bar" [ref=e697]
+                  - link "Stainless Steel Flat Bar" [ref=e698] [cursor=pointer]:
+                    - /url: https://pipex.ai/product/stainless-steel-flat-bar-1001.html
+        - generic [ref=e704]:
+          - heading "Recently Listed" [level=2] [ref=e707]:
+            - generic [ref=e708]: Recently
+            - text: Listed
+          - generic [ref=e709]:
+            - 'link "Aluminium_plates_manufacturer_in_india ₹66 Min. order: 135 unit Aluminium Plates Plate Standards : Astm A240, / Asme Sa240 Material Grades : 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420 Surface : 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc View More Bright Steel Centre 2 yrs flag IN5.0 (19) Whatsapp Get Quote" [ref=e710] [cursor=pointer]':
+              - /url: https://pipex.ai/product/aluminium-plates-1032.html
+              - img "Aluminium_plates_manufacturer_in_india" [ref=e712] [cursor=pointer]
+              - generic [ref=e713] [cursor=pointer]:
+                - paragraph [ref=e714] [cursor=pointer]: ₹66
+                - generic [ref=e715] [cursor=pointer]: "Min. order: 135 unit"
+                - paragraph [ref=e716] [cursor=pointer]: Aluminium Plates
+                - generic [ref=e717] [cursor=pointer]:
+                  - paragraph [ref=e718] [cursor=pointer]:
+                    - generic [ref=e719] [cursor=pointer]: "Plate Standards :"
+                    - text: Astm A240, / Asme Sa240
+                  - paragraph [ref=e720] [cursor=pointer]:
+                    - generic [ref=e721] [cursor=pointer]: "Material Grades :"
+                    - text: 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420
+                  - paragraph [ref=e722] [cursor=pointer]:
+                    - generic [ref=e723] [cursor=pointer]: "Surface :"
+                    - text: 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc
+                - button "View More" [ref=e724] [cursor=pointer]
+                - generic [ref=e725] [cursor=pointer]:
+                  - img [ref=e726] [cursor=pointer]
+                  - paragraph [ref=e729] [cursor=pointer]: Bright Steel Centre
+                - generic [ref=e730] [cursor=pointer]:
+                  - generic [ref=e731] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e732] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e733] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e734] [cursor=pointer]
+                  - generic [ref=e736] [cursor=pointer]: (19)
+              - generic [ref=e737] [cursor=pointer]:
+                - link "Whatsapp" [ref=e738] [cursor=pointer]:
+                  - /url: https://wa.me/919833890642?text=Aluminium Plates%0D%0Ahttps://pipex.ai/product/aluminium-plates-1032.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e739] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e740] [cursor=pointer]
+                - link "Get Quote" [ref=e742] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e743] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e744] [cursor=pointer]
+            - 'link "High_nickel_alloy_plates_manufacturer_in_india ₹88 Min. order: 200 unit High Nickel Alloy Plates Plate Standards : Astm A240, / Asme Sa240 Material Grades : 436l, 436, 439, 431, 430 Surface : 8k, No.4 View More Bright Steel Centre 2 yrs flag IN5.0 (19) Whatsapp Get Quote" [ref=e747] [cursor=pointer]':
+              - /url: https://pipex.ai/product/high-nickel-alloy-plates-1032.html
+              - img "High_nickel_alloy_plates_manufacturer_in_india" [ref=e749] [cursor=pointer]
+              - generic [ref=e750] [cursor=pointer]:
+                - paragraph [ref=e751] [cursor=pointer]: ₹88
+                - generic [ref=e752] [cursor=pointer]: "Min. order: 200 unit"
+                - paragraph [ref=e753] [cursor=pointer]: High Nickel Alloy Plates
+                - generic [ref=e754] [cursor=pointer]:
+                  - paragraph [ref=e755] [cursor=pointer]:
+                    - generic [ref=e756] [cursor=pointer]: "Plate Standards :"
+                    - text: Astm A240, / Asme Sa240
+                  - paragraph [ref=e757] [cursor=pointer]:
+                    - generic [ref=e758] [cursor=pointer]: "Material Grades :"
+                    - text: 436l, 436, 439, 431, 430
+                  - paragraph [ref=e759] [cursor=pointer]:
+                    - generic [ref=e760] [cursor=pointer]: "Surface :"
+                    - text: 8k, No.4
+                - button "View More" [ref=e761] [cursor=pointer]
+                - generic [ref=e762] [cursor=pointer]:
+                  - img [ref=e763] [cursor=pointer]
+                  - paragraph [ref=e766] [cursor=pointer]: Bright Steel Centre
+                - generic [ref=e767] [cursor=pointer]:
+                  - generic [ref=e768] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e769] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e770] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e771] [cursor=pointer]
+                  - generic [ref=e773] [cursor=pointer]: (19)
+              - generic [ref=e774] [cursor=pointer]:
+                - link "Whatsapp" [ref=e775] [cursor=pointer]:
+                  - /url: https://wa.me/919833890642?text=High Nickel Alloy Plates%0D%0Ahttps://pipex.ai/product/high-nickel-alloy-plates-1032.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e776] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e777] [cursor=pointer]
+                - link "Get Quote" [ref=e779] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e780] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e781] [cursor=pointer]
+            - 'link "Astm_a387_gr_91_alloy_steel_plates_manufacturer_in_india ₹88 Min. order: 150 unit Astm A387 Gr 91 Alloy Steel Plates Plate Standards : Astm A240 Material Grades : 410, 409l, 410s Surface : Hair Line, Sand Blast View More Bright Steel Centre 2 yrs flag IN5.0 (19) Whatsapp Get Quote" [ref=e784] [cursor=pointer]':
+              - /url: https://pipex.ai/product/astm-a387-gr-91-alloy-steel-plates-1032.html
+              - img "Astm_a387_gr_91_alloy_steel_plates_manufacturer_in_india" [ref=e786] [cursor=pointer]
+              - generic [ref=e787] [cursor=pointer]:
+                - paragraph [ref=e788] [cursor=pointer]: ₹88
+                - generic [ref=e789] [cursor=pointer]: "Min. order: 150 unit"
+                - paragraph [ref=e790] [cursor=pointer]: Astm A387 Gr 91 Alloy Steel Plates
+                - generic [ref=e791] [cursor=pointer]:
+                  - paragraph [ref=e792] [cursor=pointer]:
+                    - generic [ref=e793] [cursor=pointer]: "Plate Standards :"
+                    - text: Astm A240
+                  - paragraph [ref=e794] [cursor=pointer]:
+                    - generic [ref=e795] [cursor=pointer]: "Material Grades :"
+                    - text: 410, 409l, 410s
+                  - paragraph [ref=e796] [cursor=pointer]:
+                    - generic [ref=e797] [cursor=pointer]: "Surface :"
+                    - text: Hair Line, Sand Blast
+                - button "View More" [ref=e798] [cursor=pointer]
+                - generic [ref=e799] [cursor=pointer]:
+                  - img [ref=e800] [cursor=pointer]
+                  - paragraph [ref=e803] [cursor=pointer]: Bright Steel Centre
+                - generic [ref=e804] [cursor=pointer]:
+                  - generic [ref=e805] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e806] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e807] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e808] [cursor=pointer]
+                  - generic [ref=e810] [cursor=pointer]: (19)
+              - generic [ref=e811] [cursor=pointer]:
+                - link "Whatsapp" [ref=e812] [cursor=pointer]:
+                  - /url: https://wa.me/919833890642?text=Astm A387 Gr 91 Alloy Steel Plates%0D%0Ahttps://pipex.ai/product/astm-a387-gr-91-alloy-steel-plates-1032.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e813] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e814] [cursor=pointer]
+                - link "Get Quote" [ref=e816] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e817] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e818] [cursor=pointer]
+            - 'link "Astm_a387_gr_11_alloy_steel_plates_manufacturer_in_india ₹66 Min. order: 150 unit Astm A387 Gr 22 Alloy Steel Plates Plate Standards : Astm A240 Material Grades : 430ti, 446 Surface : Embossed View More Bright Steel Centre 2 yrs flag IN5.0 (19) Whatsapp Get Quote" [ref=e821] [cursor=pointer]':
+              - /url: https://pipex.ai/product/astm-a387-gr-22-alloy-steel-plates-1032.html
+              - img "Astm_a387_gr_11_alloy_steel_plates_manufacturer_in_india" [ref=e823] [cursor=pointer]
+              - generic [ref=e824] [cursor=pointer]:
+                - paragraph [ref=e825] [cursor=pointer]: ₹66
+                - generic [ref=e826] [cursor=pointer]: "Min. order: 150 unit"
+                - paragraph [ref=e827] [cursor=pointer]: Astm A387 Gr 22 Alloy Steel Plates
+                - generic [ref=e828] [cursor=pointer]:
+                  - paragraph [ref=e829] [cursor=pointer]:
+                    - generic [ref=e830] [cursor=pointer]: "Plate Standards :"
+                    - text: Astm A240
+                  - paragraph [ref=e831] [cursor=pointer]:
+                    - generic [ref=e832] [cursor=pointer]: "Material Grades :"
+                    - text: 430ti, 446
+                  - paragraph [ref=e833] [cursor=pointer]:
+                    - generic [ref=e834] [cursor=pointer]: "Surface :"
+                    - text: Embossed
+                - button "View More" [ref=e835] [cursor=pointer]
+                - generic [ref=e836] [cursor=pointer]:
+                  - img [ref=e837] [cursor=pointer]
+                  - paragraph [ref=e840] [cursor=pointer]: Bright Steel Centre
+                - generic [ref=e841] [cursor=pointer]:
+                  - generic [ref=e842] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e843] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e844] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e845] [cursor=pointer]
+                  - generic [ref=e847] [cursor=pointer]: (19)
+              - generic [ref=e848] [cursor=pointer]:
+                - link "Whatsapp" [ref=e849] [cursor=pointer]:
+                  - /url: https://wa.me/919833890642?text=Astm A387 Gr 22 Alloy Steel Plates%0D%0Ahttps://pipex.ai/product/astm-a387-gr-22-alloy-steel-plates-1032.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e850] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e851] [cursor=pointer]
+                - link "Get Quote" [ref=e853] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e854] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e855] [cursor=pointer]
+            - 'link "Astm_a387_gr_11_alloy_steel_plates_manufacturer_in_india ₹88 Min. order: 150 unit Astm A387 Gr 11 Alloy Steel Plates Plate Standards : Astm A240 Material Grades : 405, 409, 409l, 410 Surface : Hair Line, Sand Blast View More Bright Steel Centre 2 yrs flag IN5.0 (19) Whatsapp Get Quote" [ref=e858] [cursor=pointer]':
+              - /url: https://pipex.ai/product/astm-a387-gr-11-alloy-steel-plates-1032.html
+              - img "Astm_a387_gr_11_alloy_steel_plates_manufacturer_in_india" [ref=e860] [cursor=pointer]
+              - generic [ref=e861] [cursor=pointer]:
+                - paragraph [ref=e862] [cursor=pointer]: ₹88
+                - generic [ref=e863] [cursor=pointer]: "Min. order: 150 unit"
+                - paragraph [ref=e864] [cursor=pointer]: Astm A387 Gr 11 Alloy Steel Plates
+                - generic [ref=e865] [cursor=pointer]:
+                  - paragraph [ref=e866] [cursor=pointer]:
+                    - generic [ref=e867] [cursor=pointer]: "Plate Standards :"
+                    - text: Astm A240
+                  - paragraph [ref=e868] [cursor=pointer]:
+                    - generic [ref=e869] [cursor=pointer]: "Material Grades :"
+                    - text: 405, 409, 409l, 410
+                  - paragraph [ref=e870] [cursor=pointer]:
+                    - generic [ref=e871] [cursor=pointer]: "Surface :"
+                    - text: Hair Line, Sand Blast
+                - button "View More" [ref=e872] [cursor=pointer]
+                - generic [ref=e873] [cursor=pointer]:
+                  - img [ref=e874] [cursor=pointer]
+                  - paragraph [ref=e877] [cursor=pointer]: Bright Steel Centre
+                - generic [ref=e878] [cursor=pointer]:
+                  - generic [ref=e879] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e880] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e881] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e882] [cursor=pointer]
+                  - generic [ref=e884] [cursor=pointer]: (19)
+              - generic [ref=e885] [cursor=pointer]:
+                - link "Whatsapp" [ref=e886] [cursor=pointer]:
+                  - /url: https://wa.me/919833890642?text=Astm A387 Gr 11 Alloy Steel Plates%0D%0Ahttps://pipex.ai/product/astm-a387-gr-11-alloy-steel-plates-1032.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e887] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e888] [cursor=pointer]
+                - link "Get Quote" [ref=e890] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e891] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e892] [cursor=pointer]
+            - 'link "Stainless_steel_317317l_plates_manufacturer_in_india ₹87 Min. order: 100 plate Stainless Steel 317/317l Plates Plate Standards : Astm A240, / Asme Sa240 Material Grades : 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420 Surface : 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc View More Bright Steel Centre 2 yrs flag IN5.0 (19) Whatsapp Get Quote" [ref=e895] [cursor=pointer]':
+              - /url: https://pipex.ai/product/stainless-steel-317-317l-plates-1032.html
+              - img "Stainless_steel_317317l_plates_manufacturer_in_india" [ref=e897] [cursor=pointer]
+              - generic [ref=e898] [cursor=pointer]:
+                - paragraph [ref=e899] [cursor=pointer]: ₹87
+                - generic [ref=e900] [cursor=pointer]: "Min. order: 100 plate"
+                - paragraph [ref=e901] [cursor=pointer]: Stainless Steel 317/317l Plates
+                - generic [ref=e902] [cursor=pointer]:
+                  - paragraph [ref=e903] [cursor=pointer]:
+                    - generic [ref=e904] [cursor=pointer]: "Plate Standards :"
+                    - text: Astm A240, / Asme Sa240
+                  - paragraph [ref=e905] [cursor=pointer]:
+                    - generic [ref=e906] [cursor=pointer]: "Material Grades :"
+                    - text: 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420
+                  - paragraph [ref=e907] [cursor=pointer]:
+                    - generic [ref=e908] [cursor=pointer]: "Surface :"
+                    - text: 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc
+                - button "View More" [ref=e909] [cursor=pointer]
+                - generic [ref=e910] [cursor=pointer]:
+                  - img [ref=e911] [cursor=pointer]
+                  - paragraph [ref=e914] [cursor=pointer]: Bright Steel Centre
+                - generic [ref=e915] [cursor=pointer]:
+                  - generic [ref=e916] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e917] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e918] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e919] [cursor=pointer]
+                  - generic [ref=e921] [cursor=pointer]: (19)
+              - generic [ref=e922] [cursor=pointer]:
+                - link "Whatsapp" [ref=e923] [cursor=pointer]:
+                  - /url: https://wa.me/919833890642?text=Stainless Steel 317/317l Plates%0D%0Ahttps://pipex.ai/product/stainless-steel-317-317l-plates-1032.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e924] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e925] [cursor=pointer]
+                - link "Get Quote" [ref=e927] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e928] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e929] [cursor=pointer]
+            - 'link "Stainless_steel_410_plate_manufacturer_in_india ₹44 Min. order: 50 plate Stainless Steel 410 Plate Plate Standards : Astm A240, / Asme Sa240 Material Grades : 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420 Surface : 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc View More Bright Steel Centre 2 yrs flag IN5.0 (19) Whatsapp Get Quote" [ref=e932] [cursor=pointer]':
+              - /url: https://pipex.ai/product/stainless-steel-410-plate-1032.html
+              - img "Stainless_steel_410_plate_manufacturer_in_india" [ref=e934] [cursor=pointer]
+              - generic [ref=e935] [cursor=pointer]:
+                - paragraph [ref=e936] [cursor=pointer]: ₹44
+                - generic [ref=e937] [cursor=pointer]: "Min. order: 50 plate"
+                - paragraph [ref=e938] [cursor=pointer]: Stainless Steel 410 Plate
+                - generic [ref=e939] [cursor=pointer]:
+                  - paragraph [ref=e940] [cursor=pointer]:
+                    - generic [ref=e941] [cursor=pointer]: "Plate Standards :"
+                    - text: Astm A240, / Asme Sa240
+                  - paragraph [ref=e942] [cursor=pointer]:
+                    - generic [ref=e943] [cursor=pointer]: "Material Grades :"
+                    - text: 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420
+                  - paragraph [ref=e944] [cursor=pointer]:
+                    - generic [ref=e945] [cursor=pointer]: "Surface :"
+                    - text: 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc
+                - button "View More" [ref=e946] [cursor=pointer]
+                - generic [ref=e947] [cursor=pointer]:
+                  - img [ref=e948] [cursor=pointer]
+                  - paragraph [ref=e951] [cursor=pointer]: Bright Steel Centre
+                - generic [ref=e952] [cursor=pointer]:
+                  - generic [ref=e953] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e954] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e955] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e956] [cursor=pointer]
+                  - generic [ref=e958] [cursor=pointer]: (19)
+              - generic [ref=e959] [cursor=pointer]:
+                - link "Whatsapp" [ref=e960] [cursor=pointer]:
+                  - /url: https://wa.me/919833890642?text=Stainless Steel 410 Plate%0D%0Ahttps://pipex.ai/product/stainless-steel-410-plate-1032.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e961] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e962] [cursor=pointer]
+                - link "Get Quote" [ref=e964] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e965] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e966] [cursor=pointer]
+            - 'link "Stainless_steel_347347h_plates_manufacturer_in_india ₹44 Min. order: 50 piece Stainless Steel 347/347h Plates Plate Standards : Astm A240, / Asme Sa240 Material Grades : 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420 Surface : 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc View More Bright Steel Centre 2 yrs flag IN5.0 (19) Whatsapp Get Quote" [ref=e969] [cursor=pointer]':
+              - /url: https://pipex.ai/product/stainless-steel-347-347h-plates-1032.html
+              - img "Stainless_steel_347347h_plates_manufacturer_in_india" [ref=e971] [cursor=pointer]
+              - generic [ref=e972] [cursor=pointer]:
+                - paragraph [ref=e973] [cursor=pointer]: ₹44
+                - generic [ref=e974] [cursor=pointer]: "Min. order: 50 piece"
+                - paragraph [ref=e975] [cursor=pointer]: Stainless Steel 347/347h Plates
+                - generic [ref=e976] [cursor=pointer]:
+                  - paragraph [ref=e977] [cursor=pointer]:
+                    - generic [ref=e978] [cursor=pointer]: "Plate Standards :"
+                    - text: Astm A240, / Asme Sa240
+                  - paragraph [ref=e979] [cursor=pointer]:
+                    - generic [ref=e980] [cursor=pointer]: "Material Grades :"
+                    - text: 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420
+                  - paragraph [ref=e981] [cursor=pointer]:
+                    - generic [ref=e982] [cursor=pointer]: "Surface :"
+                    - text: 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc
+                - button "View More" [ref=e983] [cursor=pointer]
+                - generic [ref=e984] [cursor=pointer]:
+                  - img [ref=e985] [cursor=pointer]
+                  - paragraph [ref=e988] [cursor=pointer]: Bright Steel Centre
+                - generic [ref=e989] [cursor=pointer]:
+                  - generic [ref=e990] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e991] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e992] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e993] [cursor=pointer]
+                  - generic [ref=e995] [cursor=pointer]: (19)
+              - generic [ref=e996] [cursor=pointer]:
+                - link "Whatsapp" [ref=e997] [cursor=pointer]:
+                  - /url: https://wa.me/919833890642?text=Stainless Steel 347/347h Plates%0D%0Ahttps://pipex.ai/product/stainless-steel-347-347h-plates-1032.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e998] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e999] [cursor=pointer]
+                - link "Get Quote" [ref=e1001] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e1002] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e1003] [cursor=pointer]
+            - 'link "Stainless_steel_316316l316ti_plates_manufacturer_in_india ₹85 Min. order: 100 plate Stainless Steel 316/316l/316ti Plates Plate Standards : Astm A240, / Asme Sa240 Material Grades : 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420 Surface : 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc View More Bright Steel Centre 2 yrs flag IN5.0 (19) Whatsapp Get Quote" [ref=e1006] [cursor=pointer]':
+              - /url: https://pipex.ai/product/stainless-steel-316-316l-316ti-plates-1032.html
+              - img "Stainless_steel_316316l316ti_plates_manufacturer_in_india" [ref=e1008] [cursor=pointer]
+              - generic [ref=e1009] [cursor=pointer]:
+                - paragraph [ref=e1010] [cursor=pointer]: ₹85
+                - generic [ref=e1011] [cursor=pointer]: "Min. order: 100 plate"
+                - paragraph [ref=e1012] [cursor=pointer]: Stainless Steel 316/316l/316ti Plates
+                - generic [ref=e1013] [cursor=pointer]:
+                  - paragraph [ref=e1014] [cursor=pointer]:
+                    - generic [ref=e1015] [cursor=pointer]: "Plate Standards :"
+                    - text: Astm A240, / Asme Sa240
+                  - paragraph [ref=e1016] [cursor=pointer]:
+                    - generic [ref=e1017] [cursor=pointer]: "Material Grades :"
+                    - text: 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420
+                  - paragraph [ref=e1018] [cursor=pointer]:
+                    - generic [ref=e1019] [cursor=pointer]: "Surface :"
+                    - text: 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc
+                - button "View More" [ref=e1020] [cursor=pointer]
+                - generic [ref=e1021] [cursor=pointer]:
+                  - img [ref=e1022] [cursor=pointer]
+                  - paragraph [ref=e1025] [cursor=pointer]: Bright Steel Centre
+                - generic [ref=e1026] [cursor=pointer]:
+                  - generic [ref=e1027] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e1028] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e1029] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e1030] [cursor=pointer]
+                  - generic [ref=e1032] [cursor=pointer]: (19)
+              - generic [ref=e1033] [cursor=pointer]:
+                - link "Whatsapp" [ref=e1034] [cursor=pointer]:
+                  - /url: https://wa.me/919833890642?text=Stainless Steel 316/316l/316ti Plates%0D%0Ahttps://pipex.ai/product/stainless-steel-316-316l-316ti-plates-1032.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e1035] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e1036] [cursor=pointer]
+                - link "Get Quote" [ref=e1038] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e1039] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e1040] [cursor=pointer]
+            - 'link "Stainless_steel_321321h_plates_manufacturer_in_india ₹44 Min. order: 50 plate Stainless Steel 321/321h Plates Plate Standards : Astm A240, / Asme Sa240 Material Grades : 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420 Surface : 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc View More Bright Steel Centre 2 yrs flag IN5.0 (19) Whatsapp Get Quote" [ref=e1043] [cursor=pointer]':
+              - /url: https://pipex.ai/product/stainless-steel-321-321h-plates-1032.html
+              - img "Stainless_steel_321321h_plates_manufacturer_in_india" [ref=e1045] [cursor=pointer]
+              - generic [ref=e1046] [cursor=pointer]:
+                - paragraph [ref=e1047] [cursor=pointer]: ₹44
+                - generic [ref=e1048] [cursor=pointer]: "Min. order: 50 plate"
+                - paragraph [ref=e1049] [cursor=pointer]: Stainless Steel 321/321h Plates
+                - generic [ref=e1050] [cursor=pointer]:
+                  - paragraph [ref=e1051] [cursor=pointer]:
+                    - generic [ref=e1052] [cursor=pointer]: "Plate Standards :"
+                    - text: Astm A240, / Asme Sa240
+                  - paragraph [ref=e1053] [cursor=pointer]:
+                    - generic [ref=e1054] [cursor=pointer]: "Material Grades :"
+                    - text: 405, 409, 409l, 410, 410s, 415, 416, 430, 431, 439, 436, 436l, 441, 446, 430ti, 409m, 410db, 420
+                  - paragraph [ref=e1055] [cursor=pointer]:
+                    - generic [ref=e1056] [cursor=pointer]: "Surface :"
+                    - text: 2b, 2d, Ba, No.1, No.4, No.8, 8k, Mirror, Checkered, Embossed, Hair Line, Sand Blast, Brush, Etching, Etc
+                - button "View More" [ref=e1057] [cursor=pointer]
+                - generic [ref=e1058] [cursor=pointer]:
+                  - img [ref=e1059] [cursor=pointer]
+                  - paragraph [ref=e1062] [cursor=pointer]: Bright Steel Centre
+                - generic [ref=e1063] [cursor=pointer]:
+                  - generic [ref=e1064] [cursor=pointer]:
+                    - text: 2 yrs
+                    - img "flag" [ref=e1065] [cursor=pointer]
+                    - text: IN
+                  - generic [ref=e1066] [cursor=pointer]:
+                    - text: "5.0"
+                    - img [ref=e1067] [cursor=pointer]
+                  - generic [ref=e1069] [cursor=pointer]: (19)
+              - generic [ref=e1070] [cursor=pointer]:
+                - link "Whatsapp" [ref=e1071] [cursor=pointer]:
+                  - /url: https://wa.me/919833890642?text=Stainless Steel 321/321h Plates%0D%0Ahttps://pipex.ai/product/stainless-steel-321-321h-plates-1032.html%0D%0AI'm%20interested%20and%20would%20appreciate%20further%20details.
+                  - button "Whatsapp" [ref=e1072] [cursor=pointer]:
+                    - img "Whatsapp" [ref=e1073] [cursor=pointer]
+                - link "Get Quote" [ref=e1075] [cursor=pointer]:
+                  - /url: /#
+                  - button "Get Quote" [ref=e1076] [cursor=pointer]:
+                    - text: Get Quote
+                    - img [ref=e1077] [cursor=pointer]
+          - link "View more" [ref=e1081] [cursor=pointer]:
+            - /url: /recent-listed
+            - button "View more" [ref=e1082] [cursor=pointer]:
+              - text: View more
+              - img [ref=e1083] [cursor=pointer]
+        - heading "Providing Product Delivery to Worldwide" [level=3] [ref=e1088]:
+          - generic [ref=e1089]: Providing
+          - text: Product Delivery to Worldwide
+        - generic [ref=e1115]:
+          - generic [ref=e1116]: Clients who trust on our services
+          - generic [ref=e1117]:
+            - button [ref=e1118] [cursor=pointer]:
+              - img [ref=e1119] [cursor=pointer]
+            - generic [ref=e1122]:
+              - generic [ref=e1123]:
+                - heading "Top B2B Platform for Global Trade" [level=3] [ref=e1124]
+                - paragraph [ref=e1125]: ExportHub provided excellent support in understanding and meeting our specific business needs.
+                - generic [ref=e1126]:
+                  - img "David Thompson" [ref=e1127]
+                  - generic [ref=e1128]:
+                    - generic [ref=e1129]: David Thompson
+                    - generic [ref=e1130]: CEO, Thompson Industries
+              - generic [ref=e1131]:
+                - heading "Efficient and Professional B2B Platform" [level=3] [ref=e1132]
+                - paragraph [ref=e1133]: The platform made it easy for us to connect with reliable partners in multiple countries.
+                - generic [ref=e1134]:
+                  - img "Sofia Martinez" [ref=e1135]
+                  - generic [ref=e1136]:
+                    - generic [ref=e1137]: Sofia Martinez
+                    - generic [ref=e1138]: Director, EuroTrade Solutions
+              - generic [ref=e1139]:
+                - heading "A Game Changer for Our Business" [level=3] [ref=e1140]
+                - paragraph [ref=e1141]: ExportHub has been instrumental in growing our export business across new markets.
+                - generic [ref=e1142]:
+                  - img "Anil Kapoor" [ref=e1143]
+                  - generic [ref=e1144]:
+                    - generic [ref=e1145]: Anil Kapoor
+                    - generic [ref=e1146]: Managing Director, Kapoor Exports
+              - generic [ref=e1147]:
+                - heading "Trusted Platform with Excellent Support" [level=3] [ref=e1148]
+                - paragraph [ref=e1149]: The team at ExportHub ensured we had everything we needed for a smooth experience.
+                - generic [ref=e1150]:
+                  - img "Ahmed Al-Farsi" [ref=e1151]
+                  - generic [ref=e1152]:
+                    - generic [ref=e1153]: Ahmed Al-Farsi
+                    - generic [ref=e1154]: CEO, Al-Farsi Trading
+              - generic [ref=e1155]:
+                - heading "Best B2B Platform for Growth" [level=3] [ref=e1156]
+                - paragraph [ref=e1157]: We achieved incredible results, connecting with quality suppliers and buyers worldwide.
+                - generic [ref=e1158]:
+                  - img "Emily Johnson" [ref=e1159]
+                  - generic [ref=e1160]:
+                    - generic [ref=e1161]: Emily Johnson
+                    - generic [ref=e1162]: COO, Global Resources LLC
+              - generic [ref=e1163]:
+                - heading "Outstanding Service and Support" [level=3] [ref=e1164]
+                - paragraph [ref=e1165]: ExportHub’s service was exceptional, with a team that truly understands business needs.
+                - generic [ref=e1166]:
+                  - img "Jun Park" [ref=e1167]
+                  - generic [ref=e1168]:
+                    - generic [ref=e1169]: Jun Park
+                    - generic [ref=e1170]: CEO, Park Industries
+              - generic [ref=e1171]:
+                - heading "Reliable B2B Partner" [level=3] [ref=e1172]
+                - paragraph [ref=e1173]: ExportHub helped us expand our reach in Europe, making business connections easy and efficient.
+                - generic [ref=e1174]:
+                  - img "Francois Dupont" [ref=e1175]
+                  - generic [ref=e1176]:
+                    - generic [ref=e1177]: Francois Dupont
+                    - generic [ref=e1178]: Managing Partner, Dupont & Co.
+            - button [ref=e1179] [cursor=pointer]:
+              - img [ref=e1180] [cursor=pointer]
+        - generic [ref=e1183]:
+          - heading "Contact us anytime" [level=3] [ref=e1184]:
+            - text: Contact us
+            - generic [ref=e1185]: anytime
+          - generic [ref=e1186]:
+            - img "Contact" [ref=e1188]
+            - heading "Frequently Asked Questions" [level=4] [ref=e1203]
+      - generic [ref=e1212]:
+        - heading "Quick Links" [level=5] [ref=e1213]
+        - generic [ref=e1214]:
+          - generic [ref=e1215]:
+            - generic [ref=e1216]:
+              - generic [ref=e1217]:
+                - heading "Recent Product" [level=6] [ref=e1218]
+                - list [ref=e1219]:
+                  - listitem [ref=e1220]:
+                    - link "Aluminium Plates" [ref=e1221] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/aluminium-plates-1032.html
+                  - listitem [ref=e1222]:
+                    - link "High Nickel Alloy Plates" [ref=e1223] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/high-nickel-alloy-plates-1032.html
+                  - listitem [ref=e1224]:
+                    - link "Astm A387 Gr 91 Alloy Steel Plates" [ref=e1225] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/astm-a387-gr-91-alloy-steel-plates-1032.html
+                  - listitem [ref=e1226]:
+                    - link "Astm A387 Gr 22 Alloy Steel Plates" [ref=e1227] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/astm-a387-gr-22-alloy-steel-plates-1032.html
+                  - listitem [ref=e1228]:
+                    - link "Astm A387 Gr 11 Alloy Steel Plates" [ref=e1229] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/astm-a387-gr-11-alloy-steel-plates-1032.html
+                  - listitem [ref=e1230]:
+                    - link "Stainless Steel 317/317l Plates" [ref=e1231] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/stainless-steel-317-317l-plates-1032.html
+              - generic [ref=e1232]:
+                - heading "Hot Product" [level=6] [ref=e1233]
+                - list [ref=e1234]:
+                  - listitem [ref=e1235]:
+                    - link "Hex Bar" [ref=e1236] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/hex-bar-1001.html
+                  - listitem [ref=e1237]:
+                    - link "Valves" [ref=e1238] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/valves-1025.html
+                  - listitem [ref=e1239]:
+                    - link "Bright Bars" [ref=e1240] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/bright-bars-1001.html
+                  - listitem [ref=e1241]:
+                    - link "Round Bars" [ref=e1242] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/round-bars-1001.html
+                  - listitem [ref=e1243]:
+                    - link "Stainless Steel Bright Bar" [ref=e1244] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/stainless-steel-bright-bar-1001.html
+                  - listitem [ref=e1245]:
+                    - link "Ball Valves" [ref=e1246] [cursor=pointer]:
+                      - /url: https://pipex.ai/product/ball-valves-1025.html
+              - generic [ref=e1247]:
+                - heading "Resources" [level=6] [ref=e1248]
+                - list [ref=e1249]:
+                  - listitem [ref=e1250]:
+                    - link "About Pipex.ai" [ref=e1251] [cursor=pointer]:
+                      - /url: /about
+                  - listitem [ref=e1252]:
+                    - link "Recently Listed" [ref=e1253] [cursor=pointer]:
+                      - /url: /recent-listed
+                  - listitem [ref=e1254]:
+                    - link "Careers" [ref=e1255] [cursor=pointer]:
+                      - /url: /careers
+                  - listitem [ref=e1256]:
+                    - link "Support & Contact" [ref=e1257] [cursor=pointer]:
+                      - /url: /contact
+                  - listitem [ref=e1258]:
+                    - link "Blogs" [ref=e1259] [cursor=pointer]:
+                      - /url: /blogs
+              - generic [ref=e1260]:
+                - heading "Contact Us" [level=6] [ref=e1261]
+                - generic [ref=e1262]:
+                  - img [ref=e1263]
+                  - link "sales@pipex.ai" [ref=e1266] [cursor=pointer]:
+                    - /url: mailto:sales@pipex.ai
+                - list [ref=e1268]:
+                  - listitem [ref=e1269]:
+                    - link "Linkedin" [ref=e1270] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/pipex.ai/
+                      - img [ref=e1271] [cursor=pointer]
+                  - listitem [ref=e1275]:
+                    - link "Facebook" [ref=e1276] [cursor=pointer]:
+                      - /url: https://www.facebook.com/people/PipexAi/61571951571375/
+                      - img [ref=e1277] [cursor=pointer]
+                  - listitem [ref=e1279]:
+                    - link "Whastapp" [ref=e1280] [cursor=pointer]:
+                      - /url: https://wa.me/9082222751?text=Hello,%20I'm%20interested%20in%20discussing%20further%20with%20you.
+                      - img [ref=e1281] [cursor=pointer]
+                  - listitem [ref=e1283]:
+                    - link "Instagram" [ref=e1284] [cursor=pointer]:
+                      - /url: https://www.instagram.com/pipex_ai/
+                      - img [ref=e1285] [cursor=pointer]
+                  - listitem [ref=e1288]:
+                    - link "Twitter" [ref=e1289] [cursor=pointer]:
+                      - /url: https://x.com/Pipex_ai
+                      - img [ref=e1290] [cursor=pointer]
+                  - listitem [ref=e1292]:
+                    - link "Location" [ref=e1293] [cursor=pointer]:
+                      - /url: https://g.co/kgs/KnSXjP7
+                      - img [ref=e1294] [cursor=pointer]
+                  - listitem [ref=e1297]:
+                    - link "Facebook Group" [ref=e1298] [cursor=pointer]:
+                      - /url: https://www.facebook.com/share/g/1AsYpVH5eM/
+                      - img [ref=e1299] [cursor=pointer]
+            - generic [ref=e1300]:
+              - heading "Certifications" [level=6] [ref=e1301]
+              - paragraph [ref=e1302]: Our Suppliers are ISO, API & ASTM certified
+          - generic [ref=e1303]:
+            - heading "Get the latest industries solutions" [level=6] [ref=e1304]
+            - textbox "Enter Name" [ref=e1305]
+            - textbox "Email Address" [ref=e1306]
+            - button "Subscribe Now" [ref=e1307] [cursor=pointer]
+        - list [ref=e1310]:
+          - listitem [ref=e1311]:
+            - link "Privacy Policy" [ref=e1312] [cursor=pointer]:
+              - /url: /privacypolicy
+          - listitem [ref=e1313]:
+            - link "Term of use" [ref=e1314] [cursor=pointer]:
+              - /url: /termsConditions
+          - listitem [ref=e1315]:
+            - link "Sitemap" [ref=e1316] [cursor=pointer]:
+              - /url: /site/quick-links
+          - listitem [ref=e1317]:
+            - link "Copyrights" [ref=e1318] [cursor=pointer]:
+              - /url: /copyrights
+    - button "close" [ref=e1320] [cursor=pointer]:
+      - img [ref=e1321] [cursor=pointer]
+  - alert [ref=e1325]
+```
